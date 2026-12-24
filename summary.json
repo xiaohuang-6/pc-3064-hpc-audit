@@ -1,0 +1,115 @@
+{
+  "schema": "samples",
+  "columns_desc": "",
+  "meta_sample": {
+    "pc": 3064,
+    "task": 0,
+    "target": 144
+  },
+  "shard_count": 8,
+  "total_records": 1152,
+  "has_failed_field": false,
+  "failed_total": 0,
+  "seed_total": 0,
+  "unique_seeds": 0,
+  "shards": [
+    {
+      "file": "results_0.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_1.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_2.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_3.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_4.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_5.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_6.json.gz",
+      "schema": "samples",
+      "records": 144
+    },
+    {
+      "file": "results_7.json.gz",
+      "schema": "samples",
+      "records": 144
+    }
+  ],
+  "numeric_stats": {
+    "D": {
+      "count": 1152,
+      "min": 81.0,
+      "max": 18084.0,
+      "mean": 3219.0729166666665,
+      "std": 5035.553165116116
+    },
+    "L": {
+      "count": 1152,
+      "min": 9.0,
+      "max": 22.0,
+      "mean": 14.75,
+      "std": 4.602988159880492
+    },
+    "M": {
+      "count": 1152,
+      "min": 6.0,
+      "max": 16.0,
+      "mean": 10.5,
+      "std": 2.23606797749979
+    },
+    "X": {
+      "count": 1152,
+      "min": 20.0,
+      "max": 140.0,
+      "mean": 72.125,
+      "std": 28.069575017564247
+    },
+    "components": {
+      "count": 1152,
+      "min": 1.0,
+      "max": 18084.0,
+      "mean": 841.3524305555555,
+      "std": 2875.3698154229623
+    },
+    "d": {
+      "count": 1152,
+      "min": 2.0,
+      "max": 3.0,
+      "mean": 2.5,
+      "std": 0.5
+    },
+    "frozen": {
+      "count": 1152,
+      "min": 0.0,
+      "max": 18084.0,
+      "mean": 750.3324652777778,
+      "std": 2867.284536681567
+    },
+    "k": {
+      "count": 1152,
+      "min": 3.0,
+      "max": 6.0,
+      "mean": 4.5,
+      "std": 1.118033988749895
+    }
+  }
+}
